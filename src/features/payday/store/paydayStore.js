@@ -50,6 +50,7 @@ const usePaydayStore = create(
             { id: 'cash',     name: 'Cash',     balance: 0 },
             { id: 'maribank', name: 'Maribank',  balance: 0 },
             { id: 'pnb',      name: 'PNB',       balance: 0 },
+            { id: 'maya',     name: 'Maya',      balance: 0 },
           ],
           entries,
           createdAt: new Date().toISOString(),
